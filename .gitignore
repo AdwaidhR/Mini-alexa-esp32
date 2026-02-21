@@ -1,0 +1,4 @@
+config.h
+*.bin
+*.wav
+*.mp3
